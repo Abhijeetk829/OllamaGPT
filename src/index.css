@@ -1,0 +1,191 @@
+:root {
+  --var-background-primary: #1A1A1A;
+  --var-background-secondary: #242424;
+  --var-text-primary: #CECECE;
+  --var-text-secondary: #888888;
+
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: var(--var-text-primary);
+  background-color: var(--var-background-primary);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html, body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  flex-direction: column;
+}
+
+#root {
+  display: flex;
+  width: 100%;
+  flex-direction: column;
+  height: 100vh;
+  justify-content: space-between;
+}
+
+.navbar {
+  text-align: center;
+  padding: 10px 15px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.message {
+  display: flex;
+  flex-direction: column;
+}
+
+.iconSmall {
+  width: 0.75rem;
+}
+
+.messageOptions {
+  width: 12.5%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.user-message {
+  background-color: var(--var-background-secondary);
+  padding: 0.5rem 1.5rem;
+  text-align: right;
+  border-radius: 15px;
+  width: fit-content;
+}
+
+.navbar select {
+  background-color: unset;
+  padding: 15px 10px;
+  border: none;
+}
+
+.navbar select option {
+  background-color: var(--var-background-secondary);
+}
+
+.navbar select:focus-visible {
+  outline: unset;
+}
+
+.chatButton, .voiceInputButton, .fileUploadButton {
+  width: 32px;
+}
+
+.secondary-text {
+  color: var(--var-text-secondary);
+}
+
+.chatBox {
+  max-height: 77.5vh;
+  overflow-y: scroll;
+  overflow-x: hidden;
+  z-index: -1;
+}
+
+.rightButtons {
+  width: 20%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.icon {
+  display: block;
+  width: 1.5rem;
+}
+
+.messageBox {
+  background-color: var(--var-background-secondary);
+  width: unset;
+  height: 5rem;
+  overflow-y: scroll;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-radius: 1rem 1rem 0px 0px;
+  padding: 1rem 1.5rem 1.5rem 1.5rem;
+  align-items: flex-start;
+}
+
+.messageInput {
+  background-color: unset;
+  border: unset;
+  width: 100%;
+  height: 2rem;
+}
+
+.interfaceButtons {
+  display: flex;
+  width: 100%;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.messageInput:focus-visible {
+  outline: none;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
